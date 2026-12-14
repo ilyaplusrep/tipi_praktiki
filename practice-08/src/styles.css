@@ -1,0 +1,29 @@
+:root { font-family: system-ui, sans-serif; color: #1e293b; background: #f1f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+section { background: white; padding: 20px; border-radius: 12px; margin: 16px 0; }
+label { display: block; margin-top: 12px; }
+input, select, button { font: inherit; padding: 8px; }
+input, select { max-width: 100%; }
+button { cursor: pointer; margin: 6px 8px 6px 0; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+ul { list-style: none; padding: 0; }
+li { border-bottom: 1px solid #cbd5e1; padding: 12px 0; overflow-wrap: anywhere; }
+.error, [role="alert"] { color: #b91c1c; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* компактная раскладка: поля в строку, карточки плотнее */
+main > h1 { margin: 8px 0 4px; }
+main > p { margin: 4px 0; color: #475569; }
+section { padding: 14px 20px; margin: 12px 0; }
+h2 { margin: 0 0 8px; font-size: 1.15rem; }
+h3 { margin: 0 0 2px; font-size: 1rem; }
+section p { margin: 4px 0; }
+section[aria-label="Фильтры"], section:has(> #q), form { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+section[aria-label="Фильтры"] > h2, section:has(> #q) > h2, form > .actions, form > .error { width: 100%; }
+section[aria-label="Фильтры"] label, section:has(> #q) label, form label { display: inline; margin: 0; color: #475569; }
+input, select { padding: 6px; }
+li { padding: 8px 0; }
+li p { color: #475569; font-size: .92rem; margin: 2px 0 6px; }
+li button { margin: 0 6px 0 0; padding: 4px 10px; }
